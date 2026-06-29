@@ -4,26 +4,50 @@
 
 - **Interpretações boolianas** para a Lógica Proposicional Clássica
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/wK8E792poy4?si=Tkz4Py5Hcc9C8odX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=wK8E792poy4" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/wK8E792poy4/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - **Semântica de valorações** e noção de **satisfação** para a Lógica Proposicional Clássica; _classe de modelos que satisfazem_ uma dada fórmula ou conjunto de fórmulas
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/BszIcAW6ftQ?si=Q0Az7LcdKa_AyVfT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=BszIcAW6ftQ" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/BszIcAW6ftQ/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - O algoritmo das **tabelas de verdade**
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/k55iZI4by5Q?si=kjWEw2gXG_Rd2xCa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=k55iZI4by5Q" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/k55iZI4by5Q/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 ## Noção de acarretamento associada
 
 - **Consequência semântica** para a Lógica Proposicional Clássica
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/sS-teSnboTU?si=GhtXwSv4T4X7VVFT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=sS-teSnboTU" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/sS-teSnboTU/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - **Congruencialidade**: Meta-teorema de Substitutividade de Equivalentes (EN: _replacement theorem_), pela via semântica
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/HG0uRcIw11U?si=mQo5eSmahptsrmf9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=HG0uRcIw11U" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/HG0uRcIw11U/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 ## Para reflexão
 
@@ -44,6 +68,6 @@
 
 ## Links externos
 
-- [Álgebra de Boole](https://pt.wikipedia.org/wiki/%C3%81lgebra_de_Boole)
+- [Álgebra booliana — Wikipédia](https://pt.wikipedia.org/wiki/%C3%81lgebra_de_Boole)
 
 ---
