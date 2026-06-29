@@ -4,16 +4,30 @@
 
 - Regras para a **quantificação universal** intuicionista
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/B7fFRZF_wao?si=J4ZY1MVNgym6_g47" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=B7fFRZF_wao" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/B7fFRZF_wao/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Regras para a **quantificação existencial** intuicionista
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/C37Y-1vqRAY?si=TO3DFBh4aEryoSAz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=C37Y-1vqRAY" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/C37Y-1vqRAY/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Regras para a **igualdade**
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/knltOmL0XEg?si=Kp86th4zeLLhH1fn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=knltOmL0XEg" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/knltOmL0XEg/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 ## Para reflexão
 
@@ -32,9 +46,9 @@
 
 ## Links externos
 
-- [Dedução natural](https://pt.wikipedia.org/wiki/Dedu%C3%A7%C3%A3o_natural)
-- [Quantificação](https://pt.wikipedia.org/wiki/Quantificação)
-- [Quantificação existencial](http://pt.wikipedia.org/wiki/Quantifica%C3%A7%C3%A3o_existencial)
-- [Quantificação universal](https://pt.wikipedia.org/wiki/Quantifica%C3%A7%C3%A3o_universal)
+- [Dedução natural — Wikipédia](https://pt.wikipedia.org/wiki/Dedu%C3%A7%C3%A3o_natural)
+- [Quantificação — Wikipédia](https://pt.wikipedia.org/wiki/Quantificação)
+- [Quantificação existencial — Wikipédia](http://pt.wikipedia.org/wiki/Quantifica%C3%A7%C3%A3o_existencial)
+- [Quantificação universal — Wikipédia](https://pt.wikipedia.org/wiki/Quantifica%C3%A7%C3%A3o_universal)
 
 ---
