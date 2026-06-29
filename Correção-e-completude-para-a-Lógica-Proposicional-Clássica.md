@@ -4,7 +4,7 @@
 
 ## Para reflexão
 
-- Como você poderia usar o meta-teorema de completude para demonstrar a finitariedade, (_compacidade_), da relação de acarretamento associada à semântica da Lógica Proposicional Clássica?
+- Como você poderia usar o meta-teorema de completude para demonstrar a finitariedade (_compacidade_) da relação de acarretamento associada à semântica da Lógica Proposicional Clássica?
 
 ## Veja também
 
