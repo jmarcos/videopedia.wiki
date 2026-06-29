@@ -4,7 +4,7 @@
 
 - Regras para a **conjunção**, a **disjunção**, a **implicação intuicionista**, o **bottom intuicionista**, o **top** e a **negação intuicionista**: ver [[Dedução Natural para a Lógica Proposicional Intuicionista]]
 
-- Regras para a negação clássica e o bottom clássico
+- Regras para a **negação clássica** e o **bottom clássico**
 
 <div style="display: inline-flex; align-items: center;">
   <!-- Video Thumbnail -->
@@ -13,7 +13,7 @@
   </a>
 </div>
 
-- Efeitos das regras clássicas da negação sobre os demais conectivos
+- _Efeitos das regras clássicas da negação_ sobre os demais conectivos
 
 <div style="display: inline-flex; align-items: center;">
   <!-- Video Thumbnail -->
