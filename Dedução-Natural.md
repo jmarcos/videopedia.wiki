@@ -4,41 +4,81 @@
 
 - **Componentes do formalismo dedutivo da Dedução Natural**: _regras_ primitivas e derivadas, casos particulares como axiomas e teoremas, e _derivações_
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/By6E_g2xf1Q?si=nppw9caISORkfx6R" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=By6E_g2xf1Q" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/By6E_g2xf1Q/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - O **conjunto das derivações** de um sistema de Dedução Natural
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/c4gdWh7vBwQ?si=hZiKTwfVB8XqiiRx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=c4gdWh7vBwQ" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/c4gdWh7vBwQ/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - **Notação DN<sup>Tree</sup>**: derivações como árvores de fórmulas, com descarte de hipóteses
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/UdA2l5BK960?si=2hHgvdXRN6xyLdwF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=UdA2l5BK960" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/UdA2l5BK960/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Derivações: _manipulando fórmulas_ ou _sequentes_?
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/TyFDAjvSBgM?si=F21zCT_BIJ8j8Vj9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=TyFDAjvSBgM" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/TyFDAjvSBgM/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 
 ## Derivabilidade e admissibilidade
 
 - **Derivabilidade** e **admissibilidade** de regras
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/2KzJ3hB9a-Q?si=jMnGmXT28zyxi_gT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=2KzJ3hB9a-Q" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/2KzJ3hB9a-Q/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Uso de **lemas**
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9BdeXjhyJWs?si=IDzmmZ06YBdaG2Q4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=9BdeXjhyJWs" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/9BdeXjhyJWs/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Da _derivabilidade das regras estruturais_ na notação DN<sup>Tree</sup>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/jdHxUb2koy8?si=4TB5mDHXtinllSHl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=jdHxUb2koy8" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/jdHxUb2koy8/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 
 ## Noção de consequência dedutiva
 
 - Definição formal e principais meta-propriedades da **relação de consequência dedutiva** associada a um sistema de Dedução Natural
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/C9G_kswh-z4?si=e03-xA3pCRJBAJ5B" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=C9G_kswh-z4" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/C9G_kswh-z4/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 
 ## Para reflexão
@@ -64,6 +104,6 @@
 
 ## Links externos
 
-- [Dedução natural](https://pt.wikipedia.org/wiki/Dedu%C3%A7%C3%A3o_natural)
+- [Dedução natural — Wikipédia](https://pt.wikipedia.org/wiki/Dedu%C3%A7%C3%A3o_natural)
 
 ---
