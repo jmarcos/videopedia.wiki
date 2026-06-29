@@ -4,20 +4,41 @@
 
 - Definição de **relação de consequência**: versão tarskiana, unilateralista
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3eEXx4HN3AM?si=YaXVWBFtdYvb405g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=3eEXx4HN3AM" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/3eEXx4HN3AM/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
+
 Acima, também: **operador de fecho**, **teoria**, **finitariedade**, **invariância por substituição**
 
 - Noção de **equivalência lógica**
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Et_hGh-XLnM?si=wJEBPqUS6g4dBnXQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=Et_hGh-XLnM" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/Et_hGh-XLnM/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - **Congruencialidade**: enunciado e significado do Meta-teorema de Substitutividade de Equivalentes (EN: _replacement theorem_)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/fw8t7Kju3gI?si=BvTb8CH3Qv2ohtGs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=fw8t7Kju3gI" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/fw8t7Kju3gI/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Noções de **inconsistência**
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/DaBt0ZFVDtE?si=DjyyvjCdrCqcVLMR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=DaBt0ZFVDtE" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/DaBt0ZFVDtE/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 
 ## Para reflexão
