@@ -2,44 +2,27 @@
 
 ## Validade de sequentes
 
-- `¬(r ↔ p) ▶ q → ¬p`
-
-<div style="display: inline-flex; align-items: center;">
-  <!-- Video Thumbnail -->
-  <a href="https://www.youtube.com/watch?v=sS-teSnboTU&t=125s" target="_blank" style="display: inline-block;">
-    <img src="https://img.youtube.com/vi/sS-teSnboTU/sS-teSnboTU.jpg" style="width: 100%; display: block;">
+- <a href="https://www.youtube.com/watch?v=sS-teSnboTU&t=125s" target="_blank" style="display: inline-block;">
+    `¬(r ↔ p) ▶ q → ¬p`
   </a>
-</div>
 
-- `(p ∧ q) → r ▶ q → ¬p`
-
-<div style="display: inline-flex; align-items: center;">
-  <!-- Video Thumbnail -->
-  <a href="https://www.youtube.com/watch?v=sS-teSnboTU&t=178s" target="_blank" style="display: inline-block;">
-    <img src="https://img.youtube.com/vi/sS-teSnboTU/sS-teSnboTU.jpg" style="width: 100%; display: block;">
+- <a href="https://www.youtube.com/watch?v=sS-teSnboTU&t=178s" target="_blank" style="display: inline-block;">
+    `(p ∧ q) → r ▶ q → ¬p`
   </a>
-</div>
 
-- `¬(r ↔ p), (p ∧ q) → r ▷ q → ¬p`
-
-<div style="display: inline-flex; align-items: center;">
-  <!-- Video Thumbnail -->
-  <a href="https://www.youtube.com/watch?v=sS-teSnboTU&t=209s" target="_blank" style="display: inline-block;">
-    <img src="https://img.youtube.com/vi/sS-teSnboTU/sS-teSnboTU.jpg" style="width: 100%; display: block;">
+- <a href="https://www.youtube.com/watch?v=sS-teSnboTU&t=209s" target="_blank" style="display: inline-block;">
+    `¬(r ↔ p), (p ∧ q) → r ▷ q → ¬p`
   </a>
-</div>
-
 
 ## Correção de regras
 
-- `(→E) Γ₁ ⊢ φ → ψ; Γ₂ ⊢ φ / Γ₁, Γ₂ ⊢ ψ`
+- <a href="https://www.youtube.com/watch?v=bIxOFR0elFo&t=220s" target="_blank" style="display: inline-block;">
+    `(→E) Γ₁ ⊢ φ → ψ; Γ₂ ⊢ φ / Γ₁, Γ₂ ⊢ ψ`
+  </a>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/bIxOFR0elFo?si=LZ8i_sE9sdZWkRep&amp;start=220" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-- `(→I) Γ, φ ⊢ ψ / Γ ⊢ φ → ψ`
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/bIxOFR0elFo?si=AEQkyVd92T2TyYPZ&amp;start=347" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
+- <a href="https://www.youtube.com/watch?v=bIxOFR0elFo&t=347s" target="_blank" style="display: inline-block;">
+    `(→I) Γ, φ ⊢ ψ / Γ ⊢ φ → ψ`
+  </a>
 
 ## Veja também
 
