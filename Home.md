@@ -1,6 +1,7 @@
 # Introdução Computacional à Lógica Matemática
 
 - [[Relação de consequência|Relação de consequência]]
+- [[Acarretamento]]
 - [[Lógica proposicional|Lógica proposicional]]
 - [[Lógica de primeira ordem|Lógica de primeira ordem]]
 - [[Sintaxe (lógica)|Sintaxe (lógica)]]
