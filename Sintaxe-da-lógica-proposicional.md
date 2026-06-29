@@ -4,11 +4,21 @@
 
 - Fórmulas
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/OqcmQGaJjl0?si=LHdbTmm23CuFmAtl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=OqcmQGaJjl0" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/OqcmQGaJjl0/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Algumas comparações entre as linguagens proposicional e de primeira ordem
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/NuMzq-9i25o?si=TzsDOeI5KCFD643l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=NuMzq-9i25o" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/NuMzq-9i25o/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 
 ## Veja também
