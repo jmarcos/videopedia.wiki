@@ -6,11 +6,21 @@
 
 - Regras para a negação clássica e o bottom clássico
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/0RiYJ5EinRE?si=FL3GI56xNmUNKNDA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=0RiYJ5EinRE" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/0RiYJ5EinRE/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Efeitos das regras clássicas da negação sobre os demais conectivos
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/abE4_iTh_IU?si=ZIwH8qxc5JFWHgD3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=abE4_iTh_IU" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/abE4_iTh_IU/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 
 ## Para reflexão
