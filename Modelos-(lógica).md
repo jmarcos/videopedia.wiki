@@ -12,6 +12,6 @@
 
 ## Links externos
 
-- [Acarretamento (Wikipédia)](https://pt.wikipedia.org/wiki/Acarretamento)
+- [Acarretamento — Wikipédia](https://pt.wikipedia.org/wiki/Acarretamento)
 
 ---
