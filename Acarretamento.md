@@ -4,15 +4,30 @@
 
 - Relação de **acarretamento** (ou **consequência semântica** / EN: _entailment_), associada a uma propriedade unária, e suas meta-propriedades fundamentais
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/F66kTGCeB-c?si=8UFuvEPsI0yX4qs8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=F66kTGCeB-c" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/F66kTGCeB-c/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Acarretamento **associado a uma semântica proposicional**
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZqQ_tspmQRQ?si=H1kk1hqpzPU_b67c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=ZqQ_tspmQRQ" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/ZqQ_tspmQRQ/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Acarretamentos **associados a uma semântica de primeira ordem**
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/8LKRvIX3KkY?si=A1prLFmEc-gQmZgQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=8LKRvIX3KkY" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/8LKRvIX3KkY/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 Também: classes globais e locais, relativas a uma estrutura de interpretação fixa, de modelos que satisfazem uma fórmula; _validade global_ e _validade local_ de um sequente.
 
