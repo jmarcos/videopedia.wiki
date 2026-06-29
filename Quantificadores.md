@@ -45,8 +45,8 @@ Ainda: _quantificações ociosas_ e _renomeamento de variáveis_. Ilustração d
 
 ## Links externos
 
-- [Quantificação](https://pt.wikipedia.org/wiki/Quantificação)
-- [Quantificação existencial](http://pt.wikipedia.org/wiki/Quantificação_existencial)
-- [Quantificação universal](https://pt.wikipedia.org/wiki/Quantificação_universal)
+- [Quantificação — Wikipédia](https://pt.wikipedia.org/wiki/Quantificação)
+- [Quantificação existencial — Wikipédia](http://pt.wikipedia.org/wiki/Quantificação_existencial)
+- [Quantificação universal — Wikipédia](https://pt.wikipedia.org/wiki/Quantificação_universal)
 
 ---
