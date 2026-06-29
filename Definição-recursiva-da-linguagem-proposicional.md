@@ -33,8 +33,8 @@
 
 ## Links externos
 
-- [Assinatura (lógica)](https://pt.wikipedia.org/wiki/Assinatura_(l%C3%B3gica))
-- [Fórmula (lógica)](https://pt.wikipedia.org/wiki/F%C3%B3rmula_(l%C3%B3gica))
-- [Indução estrutural](https://pt.wikipedia.org/wiki/Indu%C3%A7%C3%A3o_estrutural)
+- [Assinatura (lógica) — Wikipédia](https://pt.wikipedia.org/wiki/Assinatura_(l%C3%B3gica))
+- [Fórmula (lógica) — Wikipédia](https://pt.wikipedia.org/wiki/F%C3%B3rmula_(l%C3%B3gica))
+- [Indução estrutural — Wikipédia](https://pt.wikipedia.org/wiki/Indu%C3%A7%C3%A3o_estrutural)
 
 ---
