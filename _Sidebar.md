@@ -7,6 +7,7 @@
 ## Fundamentos
 
 - [[Relação de consequência]]
+- [[Acarretamento]]
 - [[Lógica proposicional]]
 - [[Lógica de primeira ordem]]
 - [[Sintaxe (lógica)]]
@@ -51,7 +52,6 @@
 
 ## Metateoria
 
-- [[Acarretamento]]
 - [[Correção e completude]]
 - [[Correção e completude para a Lógica Proposicional Clássica]]
 - [[Correção e completude para a Lógica de Primeira Ordem Clássica]]
