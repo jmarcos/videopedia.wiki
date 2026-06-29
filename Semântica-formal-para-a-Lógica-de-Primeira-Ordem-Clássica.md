@@ -4,31 +4,66 @@
 
 - **Estruturas de interpretação** para uma assinatura de primeira ordem
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/QL_mxL3_QVg?si=bk794KoGuV9vao6H" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=QL_mxL3_QVg" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/QL_mxL3_QVg/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - **Alocações de valores para os símbolos de variável** sobre uma estrutura de interpretação
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/DvSK3t-7POQ?si=aMHq89rQx0hYEug9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=DvSK3t-7POQ" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/DvSK3t-7POQ/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - **Modelos de primeira ordem**, e _interpretações pretendidas_
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Tuj0RRKuUSo?si=35nhN9njjLID2h_Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=Tuj0RRKuUSo" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/Tuj0RRKuUSo/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Alocações _variantes_: coincidentes a menos de exceções locais
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/WU57rb6AGRE?si=ZuJVwB-rmQKrGLaH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=WU57rb6AGRE" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/WU57rb6AGRE/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - **Denotações dos termos** induzidos por uma assinatura de primeira ordem
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/LO4CZ6yvqfE?si=hz_6XrDReoZAbmJw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=LO4CZ6yvqfE" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/LO4CZ6yvqfE/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Noção de **satisfação** _para fórmulas relacionais_ e _para fórmulas quantificadas_ induzidas por uma assinatura de primeira ordem
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/S4bDWqwCGZ4?si=Lzt4ma111ZZlatW-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=S4bDWqwCGZ4" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/S4bDWqwCGZ4/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Interpretação da **igualdade** como a _identidade_
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/RTlRlxsRzjA?si=E9a1peHYYM3r2YMi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=RTlRlxsRzjA" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/RTlRlxsRzjA/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 
 ## Noções de acarretamento associadas
