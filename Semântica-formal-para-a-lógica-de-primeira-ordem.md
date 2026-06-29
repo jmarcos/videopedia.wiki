@@ -4,11 +4,21 @@
 
 - Da **verdade** e da **falsidade** de _fórmulas_ em uma estrutura de interpretação específica
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/j41Sw3dJ1rU?si=JEAtK9yaqcIWajjx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=j41Sw3dJ1rU" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/j41Sw3dJ1rU/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Da **validade** global _de um sequente_, e da validade de um sequente em uma estrutura de interpretação específica
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/bIxOFR0elFo?si=YEevumgUkQlY_wz9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=bIxOFR0elFo" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/bIxOFR0elFo/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 ## Veja também
 
