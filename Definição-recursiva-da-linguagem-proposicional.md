@@ -13,8 +13,6 @@
 
 - Como uma _álgebra absolutamente livre_ (e também como _objeto inicial_ da categoria associada)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/hCCVtDR4RVo?si=OMLB7PKyH1xZPV6n" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 <div style="display: inline-flex; align-items: center;">
   <!-- Video Thumbnail -->
   <a href="https://www.youtube.com/watch?v=7-wpBM93SyY" target="_blank" style="display: inline-block;">
