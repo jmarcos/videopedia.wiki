@@ -4,29 +4,55 @@
 
 - A **interpretação substitucional** versus a **interpretação objetual**
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/6jyw92ijy9Q?si=4EgAf1wlMSdL8wbP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=6jyw92ijy9Q" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/6jyw92ijy9Q/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 Ainda: _quantificações ociosas_ e _renomeamento de variáveis_. Ilustração detalhada da análise semântica recursiva de uma sentença contendo quantificadores.
 
-- A _dualidade_ entre os quantificadores universal e existencial
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/S4bDWqwCGZ4?si=O1gBux7FgdtfcO4K&amp;start=463" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+- A <a href="https://www.youtube.com/watch?v=S4bDWqwCGZ4&t=463s" target="_blank" style="display: inline-block;">
+    _dualidade_ entre os quantificadores
+  </a>
+universal e existencial
 
 - A _interação_ entre os quantificadores e os conectivos de _conjunção_ e de _disjunção_
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/vKxDPQgLRuU?si=tGjenIN1H-VEgDzt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=vKxDPQgLRuU" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/vKxDPQgLRuU/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - _Aninhamento_ de quantificadores
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/7ihfZ4wlgFw?si=KT_FALDrjZpglIR3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=7ihfZ4wlgFw" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/7ihfZ4wlgFw/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Quantificadores _relativizados_
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/H3HhormBWr8?si=HpkvI-ITxmfEFrHH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=H3HhormBWr8" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/H3HhormBWr8/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Quantificadores _de contagem_
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Eq1JOPhL9xE?si=BMoHXK0gBGQZ53yt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=Eq1JOPhL9xE" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/Eq1JOPhL9xE/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 
 ## Para reflexão
