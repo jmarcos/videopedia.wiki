@@ -4,15 +4,27 @@
 
 - `¬(r ↔ p) ▶ q → ¬p`
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/sS-teSnboTU?si=rEh3cXpHaQNDozE-&amp;start=125" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=sS-teSnboTU&t=125s" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/???/sS-teSnboTU.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - `(p ∧ q) → r ▶ q → ¬p`
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/sS-teSnboTU?si=-R3xOJrRoxNzA7OC&amp;start=178" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=sS-teSnboTU&t=178s" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/???/sS-teSnboTU.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - `¬(r ↔ p), (p ∧ q) → r ▷ q → ¬p`
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/sS-teSnboTU?si=AbPei5YxeB-GGsqz&amp;start=209" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 
 
 ## Correção de regras
