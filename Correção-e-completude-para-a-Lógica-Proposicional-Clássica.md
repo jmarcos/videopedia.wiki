@@ -1,6 +1,11 @@
 # Correção e completude para a Lógica Proposicional Clássica
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/0ZYp82eQ-HM?si=iR06_13xIVCHvUbJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=0ZYp82eQ-HM" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/0ZYp82eQ-HM/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 ## Para reflexão
 
