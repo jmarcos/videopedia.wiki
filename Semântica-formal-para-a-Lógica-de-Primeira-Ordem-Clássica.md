@@ -54,8 +54,8 @@
 
 ## Links externos
 
-- [Lógica de Primeira Ordem](https://pt.wikipedia.org/wiki/L%C3%B3gica_de_primeira_ordem)
-- [Interpretação (lógica)](https://pt.wikipedia.org/wiki/Interpreta%C3%A7%C3%A3o_(l%C3%B3gica))
-- [Valoração (lógica)](https://pt.wikipedia.org/wiki/Valora%C3%A7%C3%A3o)
+- [Lógica de Primeira Ordem — Wikipédia](https://pt.wikipedia.org/wiki/L%C3%B3gica_de_primeira_ordem)
+- [Interpretação (lógica) — Wikipédia](https://pt.wikipedia.org/wiki/Interpreta%C3%A7%C3%A3o_(l%C3%B3gica))
+- [Valoração (lógica) — Wikipédia](https://pt.wikipedia.org/wiki/Valora%C3%A7%C3%A3o)
 
 ---
