@@ -3,8 +3,8 @@
 ## Tópicos
 
 - Definição de **relação de consequência**: versão tarskiana, unilateralista
-
 <iframe width="560" height="315" src="https://www.youtube.com/embed/3eEXx4HN3AM?si=YaXVWBFtdYvb405g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 Acima, também: **operador de fecho**, **teoria**, **finitariedade**, **invariância por substituição**
 
 - Noção de **equivalência lógica**
