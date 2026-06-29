@@ -50,8 +50,8 @@
 
 ## Links externos
 
-- [Lógica de Primeira Ordem](https://pt.wikipedia.org/wiki/Lógica_de_primeira_ordem)
-- [Interpretação (lógica)](https://pt.wikipedia.org/wiki/Interpretação_(lógica))
-- [Valoração (lógica)](http://pt.wikipedia.org/wiki/Valoração_%28lógica%29)
+- [Lógica de Primeira Ordem — Wikipédia](https://pt.wikipedia.org/wiki/Lógica_de_primeira_ordem)
+- [Interpretação (lógica) — Wikipédia](https://pt.wikipedia.org/wiki/Interpretação_(lógica))
+- [Valoração (lógica) — Wikipédia](http://pt.wikipedia.org/wiki/Valoração_%28lógica%29)
 
 ---
