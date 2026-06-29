@@ -4,11 +4,21 @@
 
 - Da **validade de sequentes** e da **correção de regras**
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/bIxOFR0elFo?si=zGlbH0cJkoEzZfGc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=bIxOFR0elFo" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/bIxOFR0elFo/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 - Da **validade de fórmulas**
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/GUh5XOjgsWw?si=VQ2Vlpb2TMaLNi2S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="display: inline-flex; align-items: center;">
+  <!-- Video Thumbnail -->
+  <a href="https://www.youtube.com/watch?v=GUh5XOjgsWw" target="_blank" style="display: inline-block;">
+    <img src="https://img.youtube.com/vi/GUh5XOjgsWw/0.jpg" style="width: 100%; display: block;">
+  </a>
+</div>
 
 ## Veja também
 
@@ -19,13 +29,13 @@
 
 ## Links externos
 
-- [Função booleana](https://pt.wikipedia.org/wiki/Fun%C3%A7%C3%A3o_booleana)
-- [Função de verdade](https://pt.wikipedia.org/wiki/Fun%C3%A7%C3%A3o_de_verdade)
-- [Valor de verdade](https://pt.wikipedia.org/wiki/Valor_de_verdade)
-- [Valoração](https://pt.wikipedia.org/wiki/Valora%C3%A7%C3%A3o)
-- [Validade](https://pt.wikipedia.org/wiki/Validade)
-- [Completude funcional](https://pt.wikipedia.org/wiki/Completude_funcional)
-- [Completude](https://pt.wikipedia.org/wiki/Completude)
-- [Correção](https://pt.wikipedia.org/wiki/Corre%C3%A7%C3%A3o)
+- [Função booliana — Wikipédia](https://pt.wikipedia.org/wiki/Fun%C3%A7%C3%A3o_booleana)
+- [Função de verdade — Wikipédia](https://pt.wikipedia.org/wiki/Fun%C3%A7%C3%A3o_de_verdade)
+- [Valor de verdade — Wikipédia](https://pt.wikipedia.org/wiki/Valor_de_verdade)
+- [Valoração — Wikipédia](https://pt.wikipedia.org/wiki/Valora%C3%A7%C3%A3o)
+- [Validade — Wikipédia](https://pt.wikipedia.org/wiki/Validade)
+- [Completude funcional — Wikipédia](https://pt.wikipedia.org/wiki/Completude_funcional)
+- [Completude — Wikipédia](https://pt.wikipedia.org/wiki/Completude_(l%C3%B3gica))
+- [Correção — Wikipédia](https://pt.wikipedia.org/wiki/Corre%C3%A7%C3%A3o)
 
 ---
