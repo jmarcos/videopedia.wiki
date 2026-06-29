@@ -2,7 +2,7 @@
 
 ## Tópicos
 
-- Fórmulas
+- **Fórmulas**
 
 <div style="display: inline-flex; align-items: center;">
   <!-- Video Thumbnail -->
@@ -11,7 +11,7 @@
   </a>
 </div>
 
-- Algumas comparações entre as linguagens proposicional e de primeira ordem
+- Algumas _comparações_ entre as linguagens proposicional e de primeira ordem
 
 <div style="display: inline-flex; align-items: center;">
   <!-- Video Thumbnail -->
