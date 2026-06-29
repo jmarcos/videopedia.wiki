@@ -32,7 +32,6 @@
 
 - [Sintaxe (lógica) — Wikipédia](https://pt.wikipedia.org/wiki/Sintaxe_(l%C3%B3gica))
 - [Assinatura (lógica) — Wikipédia](https://pt.wikipedia.org/wiki/Assinatura_(l%C3%B3gica))
-- [Fórmula (lógica) — Wikipédia](https://pt.wikipedia.org/wiki/F%C3%B3rmula_(l%C3%B3gica))
 - [Fórmula bem formada — Wikipédia](https://pt.wikipedia.org/wiki/F%C3%B3rmula_bem_formada)
 
 ---
