@@ -16,7 +16,7 @@
 
 ## Para reflexão
 
-- De que formas poderíamos tirar proveito de uma eventual _estrutura interna_ das fórmulas que chamamos de "atômicas"?
+- De que formas poderíamos tirar proveito de uma eventual _estrutura interna_ das fórmulas que chamamos de “atômicas”?
 
 
 ## Veja também
