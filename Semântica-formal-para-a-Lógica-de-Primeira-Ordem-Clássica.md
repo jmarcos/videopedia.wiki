@@ -72,7 +72,6 @@
 
 ## Para reflexão
 
-- Como você procederia para verificar a igualdade `[[t[x ↦ u]]]<sup><I,ρ></sup> = [[t]]<sup><I,ρ[x := [[u]]<sup><I,ρ></sup>]></sup>`?
 - O que deveria mudar, na interpretação de fórmulas relacionais, no contexto de uma semântica para a _Lógica de Primeira Ordem Intuicionista_? O que dizer da interpretação de fórmulas quantificadas? Como a relação de _desigualdade_ poderia ser afetada no caso intuicionista?
 - Como você demonstraria a _correção_ da regra de congruencialidade do símbolo de igualdade?
 - Em que situações lhe pareceria viável generalizar o algoritmo das tabelas de verdade, disponível no caso proposicional, para verificar a satisfatibilidade de fórmulas de primeira ordem?
